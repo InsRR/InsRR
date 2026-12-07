@@ -24,7 +24,7 @@
 
 | 🏗️ **Building now** | 🎯 **Main focus** | 📍 **Location** |
 |:---:|:---:|:---:|
-| **OtoOko** *(engineering thesis)* · **Skarbonka** | **Next.js / Nuxt + Supabase** | **Tricity, Poland** |
+| **OtoOko** *(engineering thesis)* · **Skarbonka** *(personal project)* · **Backstage** *(team mobile app)* | **Next.js / Nuxt + Supabase** · **React Native (Expo)** | **Tricity, Poland** |
 
 | 💼 **Open to** | 📜 **Courses** | 🗣️ **Languages** |
 |:---:|:---:|:---:|
